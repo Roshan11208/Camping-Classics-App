@@ -3,7 +3,7 @@
 <p align="center"><strong>A free camping trip planner for beginners and groups.</strong><br>
 Build a packing list in under a minute, plan the trip with your campmates, and find campgrounds nearby.</p>
 
-<p align="center"><a href="https://camping-classics.pages.dev/"><strong>Open Camping Classics →</strong></a></p>
+<p align="center"><a href="https://campingclassics.app/"><strong>Open Camping Classics →</strong></a></p>
 
 ![Camping Classics on iPhone](screenshots/banner.png)
 
@@ -29,9 +29,9 @@ Turn any trip into a group trip and invite up to 20 campmates by link or email.
 - **Campfire recipes:** add a recipe's ingredients to your packing list in one tap.
 
 ### 🎲 Learn and play
-- **[Beginner camping guides](https://camping-classics.pages.dev/guides/):** setting up camp, rain, campground rules, Leave No Trace, nighttime and what beginners forget.
-- **[15 camping games](https://camping-classics.pages.dev/games/):** filters for kids, big groups, night and no-equipment games, plus "Surprise me" and your own games.
-- **[Campfire recipes](https://camping-classics.pages.dev/recipes/):** s'mores, foil-packet dinners, banana boats, walking tacos and more.
+- **[Beginner camping guides](https://campingclassics.app/guides/):** setting up camp, rain, campground rules, Leave No Trace, nighttime and what beginners forget.
+- **[15 camping games](https://campingclassics.app/games/):** filters for kids, big groups, night and no-equipment games, plus "Surprise me" and your own games.
+- **[Campfire recipes](https://campingclassics.app/recipes/):** s'mores, foil-packet dinners, banana boats, walking tacos and more.
 
 ### 📱 Works like an app
 Add it to your home screen on iPhone or Android. It has a tab bar, bottom sheets, a proper dark mode (or match your phone) and offline support. Sign in with Google or email when you want to save trips.
