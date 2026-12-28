@@ -46,8 +46,8 @@ Start a group trip from Plan, or turn any trip into one, and invite up to 20 cam
 - **[29 Georgia campground guides](https://campingclassics.app/campgrounds/):** Lake Lanier, the North Georgia mountains and state parks near Atlanta, with tips, booking links and what to pack. The team has visited 17 of them, and those are marked. There's also a side-by-side Lake Lanier comparison.
 - **Field journal pages:** some guides open like a camping journal, with pages that turn as you scroll.
 
-### 📱 Works like an app
-Add it to your home screen on iPhone or Android. It has a tab bar, bottom sheets, a proper dark mode (or match your phone) and offline support. Sign in with Google or email when you want to save trips, and delete your account any time. An Android app is in testing.
+### 📱 On iPhone and Android
+Camping Classics works on iPhone and Android today. Open [campingclassics.app](https://campingclassics.app/) on your phone and add it to your home screen, and it works like an app. It has a tab bar, bottom sheets, a proper dark mode (or match your phone) and offline support. Sign in with Google or email when you want to save trips, and delete your account any time.
 
 ## Screenshots
 
