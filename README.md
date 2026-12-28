@@ -7,13 +7,20 @@ Build a packing list in under a minute, plan the trip with your campmates, and f
 
 ![Camping Classics on iPhone](screenshots/banner.png)
 
+## See it in action
+
+<p align="center">
+<a href="video/camping-classics-demo.mp4"><img src="video/demo-preview.webp" width="300" alt="Demo: planning a trip, checking off a packing list, claiming gear in a group trip, splitting costs and browsing camp games"></a><br>
+<a href="video/camping-classics-demo.mp4">Watch the full demo with sound (34 seconds)</a>
+</p>
+
 ## What it does
 
 ### 🎒 Plan and pack
-Tell it who's coming, the dates, your camping style, the weather and what you'll be doing. Camping Classics builds a packing checklist you can tick off as you pack, with quantities, custom items, daily plans, printing and Excel import and export. Signed in, your trips save automatically and sync across devices.
+Tell it who's coming, the dates, your camping style, the weather and what you'll be doing. Camping Classics builds a packing checklist you can tick off as you pack, with suggested amounts for your group, custom items, daily plans, printing and Excel import and export. Signed in, your trips save automatically and sync across devices. If you edit the same trip on two devices, both versions are kept.
 
 ### 🎟️ Your trips
-Every trip, solo or group, lives in one Trips list, with past trips tucked away. Opening a trip shows a full-screen trip page with a ticket-style header (dates, countdown and who's coming), its packing list and day plan, plus options to rename, duplicate, share or invite people.
+Every trip, solo or group, lives in one Trips list, with past trips tucked away. Your next trips also show on the Home screen, with a countdown and how much is packed. Opening a trip shows a full-screen trip page with a ticket-style header (dates, countdown and who's coming), its packing list and day plan, plus options to rename, duplicate, share or invite people.
 
 ### 👥 Group trips
 Start a group trip from Plan, or turn any trip into one, and invite up to 20 campmates by link or email.
@@ -21,6 +28,7 @@ Start a group trip from Plan, or turn any trip into one, and invite up to 20 cam
 - **Meals:** plan who's cooking what, day by day.
 - **Rides:** add cars with open seats, and see who still needs a ride.
 - **Costs:** track who paid for what, with a "settle up" summary of who owes whom.
+- **Notifications:** turn them on to hear when campmates join, claim gear, plan meals, or add cars or costs. Changes made close together arrive as one.
 - **Updates:** a red dot on the Trips tab and the trip card when campmates change something, a "What's new" box when you open the trip, and a feed of every change with restore for deleted items.
 - **Roles:** admins and members, with safeguards so a trip is never left without an admin.
 
@@ -32,13 +40,14 @@ Start a group trip from Plan, or turn any trip into one, and invite up to 20 cam
 - **Campfire recipes:** add a recipe's ingredients to your packing list in one tap.
 
 ### 🎲 Learn and play
-- **[Beginner camping guides](https://campingclassics.app/guides/):** setting up camp, rain, campground rules, Leave No Trace, nighttime and what beginners forget.
+- **[15 beginner camping guides](https://campingclassics.app/guides/):** planning a trip, choosing a campsite, setting up camp, building a campfire, cooking, sleeping in a tent, rain, cold weather, kids, dogs and more.
 - **[15 camping games](https://campingclassics.app/games/):** filters for kids, big groups, night and no-equipment games, plus "Surprise me" and your own games.
-- **[Campfire recipes](https://campingclassics.app/recipes/):** s'mores, foil-packet dinners, banana boats, walking tacos and more.
-- **[North Georgia campgrounds](https://campingclassics.app/campgrounds/):** guides to 17 campgrounds the team visited, including 10 on Lake Lanier and 7 in the mountains, with booking links, tips and a side-by-side comparison.
+- **[9 campfire recipes](https://campingclassics.app/recipes/):** s'mores, foil-packet dinners, banana boats, walking tacos and more.
+- **[29 Georgia campground guides](https://campingclassics.app/campgrounds/):** Lake Lanier, the North Georgia mountains and state parks near Atlanta, with tips, booking links and what to pack. The team has visited 17 of them, and those are marked. There's also a side-by-side Lake Lanier comparison.
+- **Field journal pages:** some guides open like a camping journal, with pages that turn as you scroll.
 
 ### 📱 Works like an app
-Add it to your home screen on iPhone or Android. It has a tab bar, bottom sheets, a proper dark mode (or match your phone) and offline support. Sign in with Google or email when you want to save trips.
+Add it to your home screen on iPhone or Android. It has a tab bar, bottom sheets, a proper dark mode (or match your phone) and offline support. Sign in with Google or email when you want to save trips, and delete your account any time. An Android app is in testing.
 
 ## Screenshots
 
@@ -55,6 +64,12 @@ Add it to your home screen on iPhone or Android. It has a tab bar, bottom sheets
 <img src="screenshots/phone-group-costs.png" width="230" alt="Group costs and settle up">
 <img src="screenshots/phone-games-dark.png" width="230" alt="Camping games in dark mode">
 <img src="screenshots/phone-recipe-dark.png" width="230" alt="Campfire recipe in dark mode">
+</p>
+
+<p align="center">
+<img src="screenshots/phone-home.png" width="230" alt="Home screen with recent trips">
+<img src="screenshots/phone-guide-campground.png" width="230" alt="Campground guide for Fort Mountain State Park">
+<img src="screenshots/phone-guide-journal.png" width="230" alt="Vogel State Park guide as a field journal">
 </p>
 
 ![Camping Classics on desktop](screenshots/desktop-home.png)
