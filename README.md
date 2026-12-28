@@ -10,8 +10,8 @@ Build a packing list in under a minute, plan the trip with your campmates, and f
 ## See it in action
 
 <p align="center">
-<a href="video/camping-classics-demo.mp4"><img src="video/demo-preview.webp" width="300" alt="Demo: planning a trip, checking off a packing list, claiming gear in a group trip, splitting costs and browsing camp games"></a><br>
-<a href="video/camping-classics-demo.mp4">Watch the full demo with sound (34 seconds)</a>
+<a href="https://campingclassics.app/"><img src="video/demo-preview.webp" width="300" alt="Demo: planning a trip, checking off a packing list, claiming gear in a group trip, splitting costs and browsing camp games"></a><br>
+<a href="video/camping-classics-demo.mp4?raw=true">Download the full-quality video with sound (34 seconds)</a>
 </p>
 
 ## What it does
